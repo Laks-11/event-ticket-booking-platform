@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+dist/
+data/
+*.db
+*.db-*
+.env
+*.zip
+*.bundle
+__pycache__/
